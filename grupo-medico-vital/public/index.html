@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo Médico Vital | Agencia de enfermería a domicilio</title>
+<meta name="description" content="Grupo Médico Vital: enfermeras, auxiliares, cuidadores y terapias de rehabilitación a domicilio, con atención cercana y profesional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#inicio">Grupo Médico <span>Vital</span></a>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Acerca de nosotros</a>
+    <a href="#servicios">Servicios que ofrecemos</a>
+    <a href="#contacto" class="btn-nav">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <h1><span>Enfermería</span> <span>profesional,</span> <span>en tu casa.</span></h1>
+    <p class="lead">Enfermeras, auxiliares, cuidadores y terapias de rehabilitación para acompañar a quien más quieres, con trato cercano y a la hora que lo necesites.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#contacto">Solicitar atención</a>
+      <a class="btn ghost" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+  <svg class="cross" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="92" pathLength="1"/>
+    <path d="M100 52v96M52 100h96" pathLength="1"/>
+  </svg>
+</section>
+
+<section class="sec" id="nosotros">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2>Acerca de nosotros</h2>
+      <p>Somos una agencia de enfermería que lleva el cuidado profesional al hogar. Nuestro equipo acompaña a pacientes y familias en recuperaciones, cuidados prolongados y el día a día, con respeto por cada persona y su ritmo.</p>
+      <p>Seleccionamos a cada integrante del equipo y asignamos a la persona adecuada según lo que necesita el paciente, para que la familia pueda descansar con tranquilidad.</p>
+    </div>
+    <ul class="values reveal">
+      <li><b>Calidez</b>Tratamos a cada paciente como a alguien de casa.</li>
+      <li><b>Seguridad</b>Personal capacitado y atención supervisada.</li>
+      <li><b>Compromiso</b>Puntualidad y seguimiento durante todo el servicio.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec dark" id="servicios">
+  <div class="wrap">
+    <h2 class="reveal">Servicios que ofrecemos</h2>
+    <div class="grid">
+      <article class="card reveal"><h3>Enfermería general</h3><p>Administración de medicamentos, control de signos vitales y seguimiento diario del paciente.</p></article>
+      <article class="card reveal"><h3>Enfermería especializada</h3><p>Cuidados posoperatorios, geriátricos, pediátricos y de mayor complejidad.</p></article>
+      <article class="card reveal"><h3>Auxiliar de enfermería</h3><p>Apoyo en higiene, comodidad, movilidad y alimentación.</p></article>
+      <article class="card reveal"><h3>Cuidadores</h3><p>Compañía y apoyo no clínico en las actividades de cada día.</p></article>
+      <article class="card reveal"><h3>Equipo médico e insumos</h3><p>Camas, concentradores de oxígeno, sillas de ruedas, andaderas y más.</p></article>
+      <article class="card reveal"><h3>Terapias de rehabilitación</h3><p>Recuperación de movilidad y fuerza después de lesiones o cirugías.</p></article>
+    </div>
+    <p class="turnos reveal">Turnos de 8, 12 y 24 horas, según lo que necesite tu familia.</p>
+  </div>
+</section>
+
+<section class="sec" id="contacto">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2>Contacto</h2>
+      <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+      <ul class="info">
+        <li><b>Teléfono</b><a href="tel:+520000000000">+52 00 0000 0000</a></li>
+        <li><b>WhatsApp</b><a href="https://wa.me/520000000000">+52 00 0000 0000</a></li>
+        <li><b>Correo</b><a href="mailto:contacto@ejemplo.com">contacto@ejemplo.com</a></li>
+        <li><b>Dirección</b>Pendiente de confirmar</li>
+      </ul>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <label>Nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
+      <label>Correo (opcional)<input name="correo" type="email" autocomplete="email"></label>
+      <label>Servicio
+        <select name="servicio" required>
+          <option value="">Elige un servicio</option>
+          <option>Enfermería general</option><option>Enfermería especializada</option><option>Auxiliar de enfermería</option>
+          <option>Cuidadores</option><option>Equipo médico e insumos</option><option>Terapias de rehabilitación</option>
+        </select>
+      </label>
+      <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+      <input class="trap" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Enviar solicitud</button>
+      <p id="estado" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><p>© <span id="year"></span> Grupo Médico Vital. Todos los derechos reservados.</p></footer>
+<script src="main.js"></script>
+</body>
+</html>
