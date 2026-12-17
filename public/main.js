@@ -1,3 +1,4 @@
+document.documentElement.classList.add('js');
 const top = document.getElementById('top');
 const burger = document.querySelector('.burger');
 const menu = document.getElementById('menu');
@@ -35,8 +36,8 @@ form.addEventListener('submit', async (e) => {
   estado.className = ''; estado.textContent = 'Enviando...';
   try {
     const r = await fetch('/api/contacto', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
-    const j = await r.json();
-    if (!j.ok) throw new Error(j.error);
+    const j = await r.json().catch(() => null);
+    if (!j || !j.ok) throw new Error((j && j.error) || 'No pudimos enviar el mensaje. Escríbenos por correo o llámanos.');
     estado.className = 'ok'; estado.textContent = 'Mensaje enviado. Te contactaremos pronto.'; form.reset();
   } catch (err) {
     estado.className = 'err'; estado.textContent = err.message || 'No se pudo enviar. Intenta de nuevo.';
