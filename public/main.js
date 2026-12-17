@@ -12,10 +12,17 @@ menu.addEventListener('click', (e) => {
   if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); }
 });
 
-const io = new IntersectionObserver((items) => {
-  items.forEach((i) => { if (i.isIntersecting) { i.target.classList.add('in'); io.unobserve(i.target); } });
-}, { threshold: 0.15 });
-document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+const reveals = document.querySelectorAll('.reveal');
+const showAll = () => reveals.forEach((el) => el.classList.add('in'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((items) => {
+    items.forEach((i) => { if (i.isIntersecting) { i.target.classList.add('in'); io.unobserve(i.target); } });
+  }, { threshold: 0.05 });
+  reveals.forEach((el) => io.observe(el));
+  setTimeout(showAll, 3000); // red de seguridad: nada queda oculto
+} else {
+  showAll();
+}
 
 const form = document.getElementById('form');
 const estado = document.getElementById('estado');
