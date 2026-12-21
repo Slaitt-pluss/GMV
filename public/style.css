@@ -41,12 +41,16 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.2rem;color:var(--g2)}
 .values li{padding:1.1rem 0 1.1rem 1.3rem;border-left:3px solid var(--gold);margin-bottom:1rem;background:rgba(74,90,55,.08)}
 .values b{display:block;font-family:Fraunces,serif;font-size:1.2rem;color:var(--g2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:2rem}
-.card{padding:1.6rem;border:1px solid rgba(201,162,74,.4);border-top:4px solid var(--gold);border-radius:var(--r);background:var(--g1);transition:transform .3s,border-color .3s}
+.card{padding:1.6rem;border:1px solid rgba(201,162,74,.4);border-top:4px solid var(--gold);border-radius:var(--r);background:var(--g1);cursor:pointer;transition:transform .3s,border-color .3s}
 .card:hover{transform:translateY(-6px);border-color:var(--gold)}
 .card h3{font-size:1.25rem;color:var(--gold2)}
-.card{min-height:10.5rem;cursor:default}
 .card p{color:#d5dcc2;font-size:.98rem;max-height:0;opacity:0;margin-top:0;overflow:hidden;transition:max-height .4s ease,opacity .3s ease,margin-top .3s ease}
-.card:hover p,.card:focus p,.card:focus-within p{max-height:9rem;opacity:1;margin-top:.7rem}
+.card:focus-visible p,.card.open p{max-height:9rem;opacity:1;margin-top:.7rem}
+@media(hover:hover){
+  .card{min-height:10.5rem}
+  .card:hover p{max-height:9rem;opacity:1;margin-top:.7rem}
+}
+#servicios h2{text-align:center}
 @media(hover:none){.card{min-height:0}.card p{max-height:none;opacity:1;margin-top:.7rem}}
 .proc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:.4rem 3rem;margin-top:1.5rem}
 .proc li{padding:.85rem 0 .85rem 1.4rem;border-bottom:1px solid rgba(74,90,55,.25);position:relative}
