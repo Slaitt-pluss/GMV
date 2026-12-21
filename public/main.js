@@ -43,3 +43,10 @@ form.addEventListener('submit', async (e) => {
     estado.className = 'err'; estado.textContent = err.message || 'No se pudo enviar. Intenta de nuevo.';
   }
 });
+
+// Tarjetas de servicios: en pantallas táctiles se abren y cierran al tocar
+document.querySelectorAll('.card').forEach((card) => {
+  card.addEventListener('click', () => {
+    if (matchMedia('(hover:none)').matches) card.classList.toggle('open');
+  });
+});

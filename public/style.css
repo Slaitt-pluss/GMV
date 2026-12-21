@@ -51,7 +51,6 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.2rem;color:var(--g2)}
   .card:hover p{max-height:9rem;opacity:1;margin-top:.7rem}
 }
 #servicios h2{text-align:center}
-@media(hover:none){.card{min-height:0}.card p{max-height:none;opacity:1;margin-top:.7rem}}
 .proc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:.4rem 3rem;margin-top:1.5rem}
 .proc li{padding:.85rem 0 .85rem 1.4rem;border-bottom:1px solid rgba(74,90,55,.25);position:relative}
 .proc li::before{content:"";position:absolute;left:0;top:1.35rem;width:.6rem;height:.6rem;background:var(--gold);transform:rotate(45deg)}
@@ -71,6 +70,11 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 @keyframes showfb{to{opacity:1;transform:none}}
 .js .reveal.in{opacity:1;transform:none}
 .grid .reveal:nth-child(2n){transition-delay:.12s}.grid .reveal:nth-child(3n){transition-delay:.24s}
+.proc-layout{align-items:center}
+.media-card{margin:0;overflow:hidden;border-radius:var(--r);border:3px solid var(--gold);box-shadow:0 12px 30px rgba(28,37,23,.18)}
+.media-card img{display:block;width:100%;height:100%;max-height:420px;object-fit:cover}
+.contact-photo{margin-top:1.8rem;max-width:420px}
+.contact-photo img{max-height:240px}
 @media(max-width:1020px){
   .burger{display:block}
   nav{position:fixed;inset:60px 0 auto;flex-direction:column;gap:0;background:var(--g1);padding:0 1.5rem;max-height:0;overflow:hidden;transition:max-height .35s,padding .35s}
@@ -81,17 +85,10 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
   .burger[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
   .hero,.two{grid-template-columns:1fr}
   .cross{width:200px;order:-1;justify-self:start}
+  .media-card img{max-height:280px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .hero h1 span,.lead,.hero-cta,.js .reveal{opacity:1;transform:none}
   .cross circle,.cross path{stroke-dashoffset:0}
-}
-.proc-layout{align-items:center}
-.media-card{margin:0;overflow:hidden;border-radius:var(--r);border:3px solid var(--gold);box-shadow:0 12px 30px rgba(28,37,23,.18)}
-.media-card img{display:block;width:100%;height:100%;max-height:420px;object-fit:cover}
-.contact-photo{margin-top:1.8rem;max-width:420px}
-.contact-photo img{max-height:240px}
-@media(max-width:1020px){
-  .media-card img{max-height:280px}
 }
