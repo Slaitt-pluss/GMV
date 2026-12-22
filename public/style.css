@@ -94,3 +94,16 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 
 /* Textos justificados */
 .sec p,.values li,.proc li,.nota,.card p{text-align:justify;text-justify:inter-word;hyphens:auto}
+
+/* Pantalla de carga con logo */
+.gmv-loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:2rem;background:#fff;transition:opacity .6s ease,visibility .6s ease;animation:gmv-out .6s 5.5s forwards}
+.gmv-loader.hide{opacity:0;visibility:hidden}
+.gmv-logo-wrap{position:relative;width:min(320px,80vw);overflow:hidden;border-radius:16px;animation:gmv-enter .9s cubic-bezier(.22,1,.36,1) both,gmv-pulse 2.8s ease-in-out 1s infinite}
+.gmv-logo{display:block;width:100%;height:auto}
+.gmv-shine{position:absolute;inset:0;transform:translateX(-140%) skewX(-22deg);background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,0) 35%,rgba(255,244,194,.65) 50%,rgba(255,255,255,0) 65%,transparent 100%);animation:gmv-shimmer 3.6s ease-in-out 1.1s infinite;pointer-events:none}
+@keyframes gmv-enter{from{opacity:0;transform:scale(.92) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes gmv-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@keyframes gmv-shimmer{0%,65%{transform:translateX(-140%) skewX(-22deg)}100%{transform:translateX(180%) skewX(-22deg)}}
+@keyframes gmv-out{to{opacity:0;visibility:hidden}}
+.js body:not(.loaded) .hero *{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.gmv-logo-wrap,.gmv-shine{animation:none}}

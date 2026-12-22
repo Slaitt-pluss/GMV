@@ -1,4 +1,12 @@
 document.documentElement.classList.add('js');
+
+// Pantalla de carga: se muestra al menos 1.8 s y se oculta al terminar de cargar
+const loader = document.querySelector('.gmv-loader');
+const t0 = performance.now();
+const finish = () => { document.body.classList.add('loaded'); if (loader) loader.classList.add('hide'); };
+const done = () => setTimeout(finish, Math.max(0, 1800 - (performance.now() - t0)));
+if (document.readyState === 'complete') done(); else addEventListener('load', done);
+setTimeout(finish, 5000); // red de seguridad
 const top = document.getElementById('top');
 const burger = document.querySelector('.burger');
 const menu = document.getElementById('menu');
