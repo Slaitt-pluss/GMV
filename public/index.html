@@ -11,9 +11,16 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="gmv-loader" role="status" aria-label="Cargando Grupo Médico Vital">
+  <div class="gmv-logo-wrap">
+    <img src="gmv.jpeg" alt="GMV Grupo Médico Vital" class="gmv-logo">
+    <span class="gmv-shine" aria-hidden="true"></span>
+  </div>
+</div>
+
 <header class="top" id="top">
   <a class="brand" href="#inicio">Grupo Médico <span>Vital</span></a>
-  <button class="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+  <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
   <nav id="menu">
     <a href="#inicio">Inicio</a>
     <a href="#nosotros">Acerca de nosotros</a>
@@ -27,6 +34,7 @@
 <main>
 <section class="hero" id="inicio">
   <div class="hero-text">
+    <p class="eyebrow">Atención domiciliaria y hospitalaria · Turnos de 8, 12 y 24 h</p>
     <h1><span>Enfermería</span> <span>profesional,</span> <span>en tu casa.</span></h1>
     <p class="lead">Enfermeras, auxiliares, cuidadores y más servicios de salud para acompañar a quien más quieres, con trato cercano y a la hora que lo necesites.</p>
     <div class="hero-cta">
@@ -34,10 +42,10 @@
       <a class="btn ghost" href="#servicios">Ver servicios</a>
     </div>
   </div>
- <figure class="hero-logo">
-  <img src="img/Gemini_Generated_Image_7bdbf4e053dce609.png" alt="Logo de Grupo Médico Vital">
-  <span class="gmv-shine" aria-hidden="true"></span>
- </figure>
+  <figure class="hero-logo">
+    <img src="gmv.jpeg" alt="Logo de Grupo Médico Vital">
+    <span class="gmv-shine" aria-hidden="true"></span>
+  </figure>
 </section>
 
 <section class="sec" id="nosotros">
@@ -55,18 +63,18 @@
   </div>
 </section>
 
-<section class="sec dark" id="servicios">
+<section class="sec" id="servicios">
   <div class="wrap">
     <h2 class="reveal">Servicios que ofrecemos</h2>
     <div class="grid">
-      <article class="card reveal" tabindex="0"><h3>Enfermera(o) licenciado</h3><p>Atención de enfermería a cargo de profesionales con licenciatura: valoración, cuidados complejos y seguimiento del paciente.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Enfermera(o) técnico</h3><p>Cuidados de enfermería y aplicación de los tratamientos indicados por el médico.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Auxiliar de enfermería</h3><p>Apoyo en higiene, movilidad, alimentación y comodidad del paciente.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Cuidador(a)</h3><p>Compañía y apoyo en las actividades del día a día, sin procedimientos clínicos.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Niñera</h3><p>Cuidado y compañía para niños en casa, con atención y paciencia.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Traslados</h3><p>Traslado de pacientes a consultas, estudios y hospitales, con acompañamiento.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Laboratorio</h3><p>Toma de muestras y estudios de laboratorio para el paciente.</p></article>
-      <article class="card reveal" tabindex="0"><h3>Cursos</h3><p>Capacitación en cuidados de enfermería y atención al paciente.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg><h3>Enfermera(o) licenciado</h3><p class="s">Cuidados clínicos de nivel profesional</p><p class="d">Atención de enfermería a cargo de profesionales con licenciatura: valoración, cuidados complejos y seguimiento del paciente.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><h3>Enfermera(o) técnico</h3><p class="s">Tratamientos indicados por el médico</p><p class="d">Cuidados de enfermería y aplicación de los tratamientos indicados por el médico.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h4l2-5 4 10 2-5h6"/></svg><h3>Auxiliar de enfermería</h3><p class="s">Apoyo diario al paciente</p><p class="d">Apoyo en higiene, movilidad, alimentación y comodidad del paciente.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg><h3>Cuidador(a)</h3><p class="s">Compañía y apoyo cotidiano</p><p class="d">Compañía y apoyo en las actividades del día a día, sin procedimientos clínicos.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8.5 14c1 1.500 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2M9 10h.01M15 10h.01"/></svg><h3>Niñera</h3><p class="s">Cuidado infantil en casa</p><p class="d">Cuidado y compañía para niños en casa, con atención y paciencia.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-5l2-4h12l2 4v5H4zM7 16v2M17 16v2"/></svg><h3>Traslados</h3><p class="s">Acompañamiento a consultas y estudios</p><p class="d">Traslado de pacientes a consultas, estudios y hospitales, con acompañamiento.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1l-5-10V3"/></svg><h3>Laboratorio</h3><p class="s">Toma de muestras y estudios</p><p class="d">Toma de muestras y estudios de laboratorio para el paciente.</p></article>
+      <article class="card reveal" tabindex="0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg><h3>Cursos</h3><p class="s">Capacitación en cuidados</p><p class="d">Capacitación en cuidados de enfermería y atención al paciente.</p></article>
     </div>
   </div>
 </section>
@@ -75,17 +83,20 @@
   <div class="wrap two proc-layout">
     <div class="reveal">
       <h2>Procedimientos que realizamos</h2>
-      <ul class="proc">
-        <li>Instalación y retiro de suero</li>
-        <li>Instalación y retiro de sonda vesical</li>
-        <li>Baño de esponja</li>
-        <li>Retiro de puntos</li>
-        <li>Curación de heridas</li>
-        <li>Instalación de sonda nasogástrica u orogástrica</li>
-        <li>Cambio de bolsa de colostomía</li>
-        <li>Diálisis peritoneal</li>
-        <li>Y demás procedimientos</li>
-      </ul>
+      <div class="proc-groups">
+        <div class="pg"><h3>Sondas, ostomías y diálisis</h3><ul>
+          <li>Instalación y retiro de sonda vesical</li>
+          <li>Instalación de sonda nasogástrica u orogástrica</li>
+          <li>Cambio de bolsa de colostomía</li>
+          <li>Diálisis peritoneal</li></ul></div>
+        <div class="pg"><h3>Curaciones y vías</h3><ul>
+          <li>Curación de heridas</li>
+          <li>Retiro de puntos</li>
+          <li>Instalación y retiro de suero</li></ul></div>
+        <div class="pg"><h3>Higiene y soporte</h3><ul>
+          <li>Baño de esponja</li></ul></div>
+      </div>
+      <p class="proc-note">¿Necesitas otro procedimiento? Consúltanos.</p>
     </div>
     <figure class="media-card reveal">
       <img src="img/anita-shirmohamadi-ZUQINKxZPOg-unsplash.jpg" alt="Estetoscopio clínico sobre fondo claro" loading="lazy">
@@ -96,15 +107,12 @@
 <section class="sec dark" id="cobertura">
   <div class="wrap">
     <h2 class="reveal">Cobertura y alcance de nuestros servicios</h2>
-    <div class="two">
-      <div class="reveal">
-        <h3 class="sub">¿Dónde trabajamos?</h3>
-        <p>Atendemos de manera local en Ciudad de México y Zona Metropolitana del Estado de México. Dependiendo de la ubicación y duración del turno, asignamos al especialista más cercano para garantizar puntualidad.</p>
-      </div>
-      <div class="reveal">
-        <h3 class="sub">¿Qué abarca el servicio?</h3>
-        <p>Ofrecemos acompañamiento y cuidados personalizados tanto en domicilios particulares como en hospitales y clínicas, con turnos de 8, 12 y 24 horas.</p>
-      </div>
+    <div class="reveal">
+      <h3 class="chips-title">Turnos</h3>
+      <ul class="chips"><li>8 horas</li><li>12 horas</li><li>24 horas</li></ul>
+      <h3 class="chips-title">Dónde atendemos</h3>
+      <ul class="chips"><li>Domicilio particular</li><li>Hospital</li><li>Clínica</li></ul>
+      <p class="cov-where">Atendemos de manera local en Ciudad de México y Zona Metropolitana del Estado de México. Dependiendo de la ubicación y duración del turno, asignamos al especialista más cercano para garantizar puntualidad.</p>
     </div>
     <p class="nota reveal">El costo de traslado o viáticos puede variar en zonas periféricas; consulta tu código postal al cotizar.</p>
   </div>
@@ -117,6 +125,7 @@
       <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
       <ul class="info">
         <li><b>Correo</b><a href="mailto:grupomedicovitalgmv@gmail.com">grupomedicovitalgmv@gmail.com</a></li>
+        <li><b>Tiempo de respuesta estimado</b>Menos de 24 horas</li>
         <!-- Pendiente: agregar WhatsApp y teléfono cuando los tengan
         <li><b>WhatsApp</b><a href="https://wa.me/52XXXXXXXXXX">+52 XX XXXX XXXX</a></li>
         <li><b>Teléfono</b><a href="tel:+52XXXXXXXXXX">+52 XX XXXX XXXX</a></li>
@@ -127,17 +136,21 @@
       </figure>
     </div>
     <form id="form" class="reveal" novalidate>
-      <label>Nombre<input name="nombre" required autocomplete="name"></label>
-      <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
-      <label>Correo (opcional)<input name="correo" type="email" autocomplete="email"></label>
-      <label>Servicio
-        <select name="servicio" required>
-          <option value="">Elige un servicio</option>
-          <option>Enfermera(o) licenciado</option><option>Enfermera(o) técnico</option><option>Auxiliar de enfermería</option>
-          <option>Cuidador(a)</option><option>Niñera</option><option>Traslados</option>
-          <option>Laboratorio</option><option>Cursos</option><option>Procedimiento de enfermería</option>
-        </select>
-      </label>
+      <div class="pair">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
+        <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
+      </div>
+      <div class="pair">
+        <label>Correo (opcional)<input name="correo" type="email" autocomplete="email"></label>
+        <label>Servicio
+          <select name="servicio" required>
+            <option value="">Elige un servicio</option>
+            <option>Enfermera(o) licenciado</option><option>Enfermera(o) técnico</option><option>Auxiliar de enfermería</option>
+            <option>Cuidador(a)</option><option>Niñera</option><option>Traslados</option>
+            <option>Laboratorio</option><option>Cursos</option><option>Procedimiento de enfermería</option>
+          </select>
+        </label>
+      </div>
       <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
       <input class="trap" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">Enviar solicitud</button>
@@ -145,6 +158,7 @@
     </form>
   </div>
 </section>
+</main>
 
 <footer><p>© <span id="year"></span> Grupo Médico Vital. Todos los derechos reservados.</p></footer>
 <script src="main.js"></script>
