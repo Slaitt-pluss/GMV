@@ -13,10 +13,9 @@
 <body>
 <div class="gmv-loader" role="status" aria-label="Cargando Grupo Médico Vital">
   <div class="gmv-logo-wrap">
-    <img src="/img/gmv.png" alt="GMV Grupo Médico Vital" class="gmv-logo">
+    <img src="gmv.jpeg" alt="GMV Grupo Médico Vital" class="gmv-logo">
     <span class="gmv-shine" aria-hidden="true"></span>
   </div>
-</div>
 </div>
 
 <header class="top" id="top">
@@ -44,9 +43,9 @@
     </div>
   </div>
   <figure class="hero-logo">
-  <img src="/img/gmv.png" alt="Logotipo de Grupo Médico Vital con el texto GMV, sobre un fondo claro">
-  <span class="gmv-shine" aria-hidden="true"></span>
-</figure>
+    <img src="gmv.jpeg" alt="Logo de Grupo Médico Vital">
+    <span class="gmv-shine" aria-hidden="true"></span>
+  </figure>
 </section>
 
 <section class="sec" id="nosotros">
@@ -100,7 +99,7 @@
       <p class="proc-note">¿Necesitas otro procedimiento? Consúltanos.</p>
     </div>
     <figure class="media-card reveal">
-      <img src="/img/anita-shirmohamadi-ZUQINKxZPOg-unsplash.jpg" alt="Estetoscopio clínico sobre fondo claro" loading="lazy">
+      <img src="img/anita-shirmohamadi-ZUQINKxZPOg-unsplash.jpg" alt="Estetoscopio clínico sobre fondo claro" loading="lazy">
     </figure>
   </div>
 </section>
@@ -115,80 +114,48 @@
       <ul class="chips"><li>Domicilio particular</li><li>Hospital</li><li>Clínica</li></ul>
       <p class="cov-where">Atendemos de manera local en Ciudad de México y Zona Metropolitana del Estado de México. Dependiendo de la ubicación y duración del turno, asignamos al especialista más cercano para garantizar puntualidad.</p>
     </div>
+    <p class="nota reveal">El costo de traslado o viáticos puede variar en zonas periféricas; consulta tu código postal al cotizar.</p>
   </div>
 </section>
 
-<section id="contacto" class="gmv-contact">
-  <div class="gmv-contact__grid">
-    <aside class="gmv-contact__info">
-      <figure class="gmv-contact__media">
-        <img src="img/" alt="Coordinación de enfermería de Grupo Médico Vital">
-      </figure>
-
+<section class="sec" id="contacto" data-wa="52XXXXXXXXXX">
+  <div class="wrap two">
+    <div class="reveal">
       <h2>Contacto</h2>
       <p>Cuéntanos qué necesitas y te asignamos al especialista adecuado.</p>
-
-      <ul class="gmv-contact__meta">
-        <li><strong>Correo:</strong> <a href="mailto:grupomedicovitalgmv@gmail.com">grupomedicovitalgmv@gmail.com</a></li>
-        <li><strong>Cobertura:</strong> CDMX y Zona Metropolitana del Edo. Méx.</li>
-        <li><strong>Turnos:</strong> 8, 12 y 24 horas (domicilio, hospital o clínica)</li>
+      <div class="contact-actions"><a class="btn-wa wa-direct" href="#contacto">Escríbenos por WhatsApp</a></div>
+      <ul class="info">
+        <li><b>Correo</b><a href="mailto:grupomedicovitalgmv@gmail.com">grupomedicovitalgmv@gmail.com</a></li>
+        <li><b>Cobertura</b>CDMX y Zona Metropolitana del Edo. Méx.</li>
+        <li><b>Turnos</b>8, 12 y 24 horas (domicilio, hospital o clínica)</li>
       </ul>
-
-      <a class="gmv-btn gmv-btn--wa" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20Grupo%20M%C3%A9dico%20Vital." target="_blank" rel="noopener">
-        Cotizar por WhatsApp
-      </a>
-    </aside>
-
-    <form id="gmv-contact-form" class="gmv-contact__form" novalidate>
-      <div class="gmv-row">
-        <label>Nombre
-          <input type="text" name="nombre" required autocomplete="name">
-        </label>
-        <label>Teléfono
-          <input type="tel" name="telefono" required autocomplete="tel" inputmode="tel">
-        </label>
-      </div>
-
-      <div class="gmv-row">
-        <label>Correo (opcional)
-          <input type="email" name="correo" autocomplete="email">
-        </label>
+      <figure class="media-card contact-photo">
+        <img src="img/national-cancer-institute-NFvdKIhxYlU-unsplash.jpg" alt="Atención y contacto con equipo de enfermería" loading="lazy">
+      </figure>
+    </div>
+    <form id="wa-form" class="reveal" novalidate>
+      <h3>O llena el formulario y lo enviamos por WhatsApp</h3>
+      <div class="pair">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
         <label>Servicio
           <select name="servicio" required>
             <option value="">Elige un servicio</option>
-            <option>Enfermera(o) licenciado</option>
-            <option>Enfermera(o) técnico</option>
-            <option>Auxiliar de enfermería</option>
-            <option>Cuidador(a)</option>
-            <option>Niñera</option>
-            <option>Traslados</option>
-            <option>Laboratorio</option>
-            <option>Cursos</option>
-            <option>Procedimiento de enfermería</option>
+            <option>Enfermera(o) licenciado</option><option>Enfermera(o) técnico</option><option>Auxiliar de enfermería</option>
+            <option>Cuidador(a)</option><option>Niñera</option><option>Traslados</option>
+            <option>Laboratorio</option><option>Cursos</option><option>Procedimiento de enfermería</option>
           </select>
         </label>
       </div>
-
-      <div class="gmv-row">
+      <div class="pair">
         <label>Turno
-          <select name="turno">
-            <option value="8 horas">8 horas</option>
-            <option value="12 horas">12 horas</option>
-            <option value="24 horas">24 horas</option>
-            <option value="Por definir">Por definir</option>
-          </select>
+          <select name="turno"><option>8 horas</option><option>12 horas</option><option>24 horas</option><option>Por definir</option></select>
         </label>
-        <label>Código postal / Zona
-          <input type="text" name="zona" placeholder="Ej. 57000 / Nezahualcóyotl">
-        </label>
+        <label>Código postal / zona<input name="zona" autocomplete="postal-code"></label>
       </div>
-
-      <label>Mensaje
-        <textarea name="mensaje" rows="4" placeholder="Estado del paciente, horarios o dudas..."></textarea>
-      </label>
-
-      <button type="submit" class="gmv-btn gmv-btn--primary">Enviar solicitud</button>
-      <p id="gmv-form-status" class="gmv-status" role="status" aria-live="polite"></p>
+      <label>Mensaje (opcional)<textarea name="mensaje" rows="4"></textarea></label>
+      <button class="btn-wa" type="submit">Enviar por WhatsApp</button>
+      <p id="estado" role="status"></p>
+      <p class="wa-note">No guardamos tus datos en el sitio: el mensaje se abre en WhatsApp para que tú lo envíes.</p>
     </form>
   </div>
 </section>
@@ -196,5 +163,6 @@
 
 <footer><p>© <span id="year"></span> Grupo Médico Vital. Todos los derechos reservados.</p></footer>
 <script src="main.js"></script>
+<script src="whatsapp.js"></script>
 </body>
 </html>

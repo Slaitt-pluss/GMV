@@ -5,7 +5,7 @@ body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--
 h1,h2,h3,.brand{font-family:Fraunces,Georgia,serif;line-height:1.15}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:1.05rem clamp(1rem,4vw,3rem);background:var(--g1);border-bottom:1px solid rgba(201,162,74,.35);transition:box-shadow .3s}
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:.9rem clamp(1rem,4vw,3rem);background:var(--g1);border-bottom:1px solid rgba(201,162,74,.35);transition:box-shadow .3s}
 .top.scrolled{box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .brand{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:700}.brand span{color:var(--gold)}
 nav{display:flex;gap:1.3rem;align-items:center}
@@ -23,7 +23,7 @@ nav a:hover::after{width:100%}
 .hero h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:700}
 .hero h1 span{display:inline-block;opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
 .hero h1 span:nth-child(2){animation-delay:.25s}.hero h1 span:nth-child(3){animation-delay:.5s;color:var(--gold)}
-.lead{max-width:34rem;margin:1.8rem 0 2.4rem;color:#dfe5cc;opacity:0;animation:up .8s .8s forwards}
+.lead{max-width:34rem;margin:1.5rem 0 2rem;color:#dfe5cc;opacity:0;animation:up .8s .8s forwards}
 .hero-cta{display:flex;gap:1rem;flex-wrap:wrap;opacity:0;animation:up .8s 1s forwards}
 .cross{width:min(100%,380px);justify-self:center;fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round}
 .cross circle,.cross path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s .3s ease forwards}
@@ -55,6 +55,7 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.2rem;color:var(--g2)}
 .proc li{padding:.85rem 0 .85rem 1.4rem;border-bottom:1px solid rgba(74,90,55,.25);position:relative}
 .proc li::before{content:"";position:absolute;left:0;top:1.35rem;width:.6rem;height:.6rem;background:var(--gold);transform:rotate(45deg)}
 .sub{font-size:1.35rem;color:var(--gold2);margin-bottom:.6rem}
+.nota{margin-top:2rem;padding-left:1.1rem;border-left:3px solid var(--gold);color:#d5dcc2;font-size:.98rem}
 .info{list-style:none;padding:0;margin-top:1.5rem}
 .info li{margin-bottom:1rem}.info b{display:block;color:var(--g3)}
 .info a{text-decoration:none;border-bottom:1px solid var(--gold)}
@@ -74,7 +75,6 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 .media-card img{display:block;width:100%;height:100%;max-height:420px;object-fit:cover}
 .contact-photo{margin-top:1.8rem;max-width:420px}
 .contact-photo img{max-height:240px}
-
 @media(max-width:1020px){
   .burger{display:block}
   nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--g1);padding:0 1.5rem;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s,padding .35s,visibility .35s}
@@ -112,10 +112,9 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 @media(prefers-reduced-motion:reduce){.gmv-logo-wrap,.gmv-shine{animation:none}}
 
 /* Logo en el inicio */
-.hero-logo{position:relative;justify-self:center;margin:0;padding:.9rem;width:min(100%,420px);overflow:hidden;border-radius:18px;background:#fff;border:3px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.35);opacity:0;animation:up .9s .5s forwards}
+.hero-logo{position:relative;justify-self:center;margin:0;padding:.9rem;width:min(100%,420px);overflow:hidden;border-radius:18px;background:#fff;border:3px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.35);opacity:0;animation:up .9s .5s forwards,gmv-float 6s ease-in-out 1.5s infinite}
 .hero-logo img{display:block;width:100%;height:auto}
-.hero-logo .gmv-shine{animation:gmv-slow 7s ease-in-out 2.5s infinite}
-@keyframes gmv-slow{0%,86%{transform:translateX(-140%) skewX(-22deg)}100%{transform:translateX(180%) skewX(-22deg)}}
+@keyframes gmv-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 
 /* Celulares */
 @media(max-width:600px){
@@ -128,9 +127,14 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 }
 
 /* Rediseño: inicio, procedimientos, cobertura y contacto */
+.top{padding-top:1.05rem;padding-bottom:1.05rem}
 .eyebrow{display:flex;align-items:center;gap:.7rem;margin-bottom:1.3rem;font-size:.92rem;font-weight:500;color:var(--gold2);opacity:0;animation:up .8s .1s forwards}
 .eyebrow::before{content:"";width:2rem;height:2px;background:var(--gold);flex:none}
+.lead{margin:1.8rem 0 2.4rem}
 @media(min-width:601px){.hero{padding-top:8.5rem;padding-bottom:5rem;gap:3rem}}
+.hero-logo{animation:up .9s .5s forwards}
+.hero-logo .gmv-shine{animation:gmv-slow 7s ease-in-out 2.5s infinite}
+@keyframes gmv-slow{0%,86%{transform:translateX(-140%) skewX(-22deg)}100%{transform:translateX(180%) skewX(-22deg)}}
 .proc-groups{display:grid;gap:1.4rem;margin-top:1.4rem}
 .pg h3{font-size:1.05rem;color:var(--g3);margin-bottom:.5rem;padding-bottom:.4rem;border-bottom:1px solid rgba(201,162,74,.6)}
 .pg ul{list-style:none;padding:0;display:grid;gap:.15rem}
@@ -141,9 +145,11 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
 .chips li{padding:.5rem 1.1rem;border:1px solid rgba(201,162,74,.6);border-radius:999px;color:#fff;background:rgba(255,255,255,.05)}
 .cov-where{margin-top:1.8rem;max-width:44rem}
-.nota{margin-top:2rem;padding-left:1.1rem;font-size:.88rem;color:#aab39a;border-left:2px solid rgba(201,162,74,.4)}
+.nota{font-size:.88rem;color:#aab39a;border-left:2px solid rgba(201,162,74,.4)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .pair label{min-width:0}
+@media(max-width:600px){.pair{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero-logo,.eyebrow{opacity:1;transform:none}}
 
 /* Correcciones agregadas en #contacto */
 section#contacto.sec{background:var(--paper)}
@@ -154,7 +160,7 @@ section#contacto .info li{margin:0;padding:.85rem 1rem;background:#fff;border:1p
 section#contacto .info b{font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.2rem}
 section#contacto .info a{color:var(--g1);word-break:break-word}
 section#contacto .contact-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.15rem}
-section#contacto .btn-wa{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.35rem;border-radius:var(--r);background:#1f7a46;color:#fff;font-weight:600;text-decoration:none;border:0;transition:transform .2s,filter .2s}
+section#contacto .btn-wa{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.35rem;border-radius:var(--r);background:#1f7a46;color:#fff;font:600 1rem Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,filter .2s}
 section#contacto .btn-wa:hover{transform:translateY(-2px);filter:brightness(1.06)}
 section#contacto .contact-photo{margin:1.25rem 0 0;max-width:400px;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:2px solid var(--gold);box-shadow:0 10px 24px rgba(28,37,23,.12)}
 section#contacto .contact-photo img{display:block;width:100%;height:100%;max-height:none;object-fit:cover}
@@ -163,14 +169,14 @@ section#contacto label{color:var(--g2);font-weight:600;font-size:.88rem}
 section#contacto input,section#contacto select,section#contacto textarea{width:100%;min-width:0;background:#fafbf6;color:var(--ink)}
 section#contacto input:focus,section#contacto select:focus,section#contacto textarea:focus{background:#fff}
 section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
-
+.wa-note{font-size:.88rem;color:#5b6650}
 @media(max-width:860px){
   section#contacto .two{grid-template-columns:1fr}
   section#contacto .contact-photo{max-width:100%}
 }
 @media(max-width:600px){
-  .pair{grid-template-columns:1fr}
   section#contacto form{padding:1.3rem}
   section#contacto .btn-wa{width:100%}
 }
-@media(prefers-reduced-motion:reduce){.hero-logo,.eyebrow{opacity:1;transform:none}}
+/* Logo del inicio en celular y tablet (debe ir después de la regla base) */
+@media(max-width:1020px){.hero-logo{justify-self:start;width:min(70%,260px)}}
