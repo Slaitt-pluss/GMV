@@ -118,43 +118,77 @@
   </div>
 </section>
 
-<section class="sec" id="contacto">
-  <div class="wrap two">
-    <div class="reveal">
-      <h2>Contacto</h2>
-      <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
-      <ul class="info">
-        <li><b>Correo</b><a href="mailto:grupomedicovitalgmv@gmail.com">grupomedicovitalgmv@gmail.com</a></li>
-        <li><b>Tiempo de respuesta estimado</b>Menos de 24 horas</li>
-        <!-- Pendiente: agregar WhatsApp y teléfono cuando los tengan
-        <li><b>WhatsApp</b><a href="https://wa.me/52XXXXXXXXXX">+52 XX XXXX XXXX</a></li>
-        <li><b>Teléfono</b><a href="tel:+52XXXXXXXXXX">+52 XX XXXX XXXX</a></li>
-        -->
-      </ul>
-      <figure class="media-card contact-photo">
-        <img src="img/national-cancer-institute-NFvdKIhxYlU-unsplash.jpg" alt="Atención y contacto con equipo de enfermería" loading="lazy">
+<section id="contacto" class="gmv-contact">
+  <div class="gmv-contact__grid">
+    <aside class="gmv-contact__info">
+      <figure class="gmv-contact__media">
+        <img src="/img/estetoscopio-laptop.jpg" alt="Coordinación de enfermería de Grupo Médico Vital">
       </figure>
-    </div>
-    <form id="form" class="reveal" novalidate>
-      <div class="pair">
-        <label>Nombre<input name="nombre" required autocomplete="name"></label>
-        <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel"></label>
+
+      <h2>Contacto</h2>
+      <p>Cuéntanos qué necesitas y te asignamos al especialista adecuado.</p>
+
+      <ul class="gmv-contact__meta">
+        <li><strong>Correo:</strong> <a href="mailto:grupomedicovitalgmv@gmail.com">grupomedicovitalgmv@gmail.com</a></li>
+        <li><strong>Cobertura:</strong> CDMX y Zona Metropolitana del Edo. Méx.</li>
+        <li><strong>Turnos:</strong> 8, 12 y 24 horas (domicilio, hospital o clínica)</li>
+      </ul>
+
+      <a class="gmv-btn gmv-btn--wa" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20Grupo%20M%C3%A9dico%20Vital." target="_blank" rel="noopener">
+        Cotizar por WhatsApp
+      </a>
+    </aside>
+
+    <form id="gmv-contact-form" class="gmv-contact__form" novalidate>
+      <div class="gmv-row">
+        <label>Nombre
+          <input type="text" name="nombre" required autocomplete="name">
+        </label>
+        <label>Teléfono
+          <input type="tel" name="telefono" required autocomplete="tel" inputmode="tel">
+        </label>
       </div>
-      <div class="pair">
-        <label>Correo (opcional)<input name="correo" type="email" autocomplete="email"></label>
+
+      <div class="gmv-row">
+        <label>Correo (opcional)
+          <input type="email" name="correo" autocomplete="email">
+        </label>
         <label>Servicio
           <select name="servicio" required>
             <option value="">Elige un servicio</option>
-            <option>Enfermera(o) licenciado</option><option>Enfermera(o) técnico</option><option>Auxiliar de enfermería</option>
-            <option>Cuidador(a)</option><option>Niñera</option><option>Traslados</option>
-            <option>Laboratorio</option><option>Cursos</option><option>Procedimiento de enfermería</option>
+            <option>Enfermera(o) licenciado</option>
+            <option>Enfermera(o) técnico</option>
+            <option>Auxiliar de enfermería</option>
+            <option>Cuidador(a)</option>
+            <option>Niñera</option>
+            <option>Traslados</option>
+            <option>Laboratorio</option>
+            <option>Cursos</option>
+            <option>Procedimiento de enfermería</option>
           </select>
         </label>
       </div>
-      <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
-      <input class="trap" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Enviar solicitud</button>
-      <p id="estado" role="status"></p>
+
+      <div class="gmv-row">
+        <label>Turno
+          <select name="turno">
+            <option value="8 horas">8 horas</option>
+            <option value="12 horas">12 horas</option>
+            <option value="24 horas">24 horas</option>
+            <option value="Por definir">Por definir</option>
+          </select>
+        </label>
+        <label>Código postal / Zona
+          <input type="text" name="zona" placeholder="Ej. 57000 / Nezahualcóyotl">
+        </label>
+      </div>
+
+      <label>Mensaje
+        <textarea name="mensaje" rows="4" placeholder="Estado del paciente, horarios o dudas..."></textarea>
+      </label>
+
+      <button type="submit" class="gmv-btn gmv-btn--primary">Enviar solicitud</button>
+      <p id="gmv-form-status" class="gmv-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
