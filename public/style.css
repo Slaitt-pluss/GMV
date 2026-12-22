@@ -72,8 +72,8 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 .proc-layout{align-items:center}
 .media-card{margin:0;overflow:hidden;border-radius:var(--r);border:3px solid var(--gold);box-shadow:0 12px 30px rgba(28,37,23,.18)}
 .media-card img{display:block;width:100%;height:100%;max-height:420px;object-fit:cover}
-.contact-photo{margin-top:1.4rem;max-width:100%;border-radius:var(--r);overflow:hidden;border:2px solid var(--gold);box-shadow:0 10px 26px rgba(28,37,23,.12)}
-.contact-photo img{display:block;width:100%;height:210px;max-height:240px;object-fit:cover}
+.contact-photo{margin-top:1.8rem;max-width:420px}
+.contact-photo img{max-height:240px}
 
 @media(max-width:1020px){
   .burger{display:block}
@@ -145,22 +145,32 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .pair label{min-width:0}
 
-/* Contacto refinado */
-#contacto .two{align-items:start;gap:clamp(2rem,4vw,3.5rem)}
-#contacto .info{margin-top:1.25rem;display:grid;gap:.85rem}
-#contacto .info li{margin:0;padding:.85rem 1rem;background:#fff;border:1px solid rgba(44,58,35,.14);border-left:3px solid var(--gold);border-radius:var(--r)}
-#contacto .info b{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.15rem}
-#contacto .info a{border-bottom:1px solid rgba(201,162,74,.65);word-break:break-word}
-.contact-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem}
-.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.25rem;border-radius:var(--r);background:#1f7a46;color:#fff;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.15);transition:transform .2s,filter .2s}
-.btn-wa:hover{transform:translateY(-2px);filter:brightness(1.06)}
-#contacto form{padding:2rem;border-radius:10px;gap:1.05rem}
-#contacto form label{color:var(--g2);font-weight:600;font-size:.9rem}
-#contacto form button[type="submit"]{width:100%;margin-top:.25rem}
+/* Correcciones agregadas en #contacto */
+section#contacto.sec{background:var(--paper)}
+section#contacto .wrap{max-width:1120px;margin:0 auto}
+section#contacto .two{display:grid;grid-template-columns:minmax(280px,.92fr) minmax(0,1.08fr);gap:clamp(1.75rem,4vw,3.25rem);align-items:start}
+section#contacto .info{margin-top:1.25rem;display:grid;gap:.8rem}
+section#contacto .info li{margin:0;padding:.85rem 1rem;background:#fff;border:1px solid rgba(44,58,35,.16);border-left:3px solid var(--gold);border-radius:var(--r);font-size:.95rem}
+section#contacto .info b{font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.2rem}
+section#contacto .info a{color:var(--g1);word-break:break-word}
+section#contacto .contact-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.15rem}
+section#contacto .btn-wa{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.35rem;border-radius:var(--r);background:#1f7a46;color:#fff;font-weight:600;text-decoration:none;border:0;transition:transform .2s,filter .2s}
+section#contacto .btn-wa:hover{transform:translateY(-2px);filter:brightness(1.06)}
+section#contacto .contact-photo{margin:1.25rem 0 0;max-width:400px;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:2px solid var(--gold);box-shadow:0 10px 24px rgba(28,37,23,.12)}
+section#contacto .contact-photo img{display:block;width:100%;height:100%;max-height:none;object-fit:cover}
+section#contacto form{padding:1.85rem;border-radius:10px;gap:.95rem}
+section#contacto label{color:var(--g2);font-weight:600;font-size:.88rem}
+section#contacto input,section#contacto select,section#contacto textarea{width:100%;min-width:0;background:#fafbf6;color:var(--ink)}
+section#contacto input:focus,section#contacto select:focus,section#contacto textarea:focus{background:#fff}
+section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
 
+@media(max-width:860px){
+  section#contacto .two{grid-template-columns:1fr}
+  section#contacto .contact-photo{max-width:100%}
+}
 @media(max-width:600px){
   .pair{grid-template-columns:1fr}
-  #contacto form{padding:1.35rem}
-  .contact-actions .btn-wa{width:100%}
+  section#contacto form{padding:1.3rem}
+  section#contacto .btn-wa{width:100%}
 }
 @media(prefers-reduced-motion:reduce){.hero-logo,.eyebrow{opacity:1;transform:none}}
