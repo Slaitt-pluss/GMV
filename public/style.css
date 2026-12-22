@@ -92,3 +92,5 @@ footer{background:var(--g1);color:#c9d1b4;text-align:center;padding:1.6rem;font-
   .hero h1 span,.lead,.hero-cta,.js .reveal{opacity:1;transform:none}
   .cross circle,.cross path{stroke-dashoffset:0}
 }
+/* Textos justificados */
+.sec p,.values li,.proc li,.nota,.card p{text-align:justify;text-justify:inter-word;hyphens:auto}
