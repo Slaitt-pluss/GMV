@@ -180,3 +180,24 @@ section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
 }
 /* Logo del inicio en celular y tablet (debe ir después de la regla base) */
 @media(max-width:1020px){.hero-logo{justify-self:start;width:min(70%,260px)}}
+
+/* Llamadas a la acción */
+.cta-band{text-align:center}
+.cta-band p{text-align:center}
+.cta-band .btn{margin-top:.6rem}
+.cta-alt{margin-top:1rem;font-size:.92rem}
+.cta-alt a{color:#dfe5cc;text-decoration:none;border-bottom:1px solid var(--gold)}
+.wa-float{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.15rem;border-radius:999px;background:#1f7a46;color:#fff;font:600 .95rem Figtree,sans-serif;text-decoration:none;border:2px solid var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .2s,filter .2s}
+.wa-float:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.wa-float svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+/* El menú de tres líneas aparece antes, para que el botón largo del menú no se desborde */
+@media(max-width:1200px){
+  .burger{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--g1);padding:0 1.5rem;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s,padding .35s,visibility .35s}
+  nav.open{max-height:85vh;padding:1rem 1.5rem 1.5rem;visibility:visible;border-bottom:1px solid rgba(201,162,74,.35)}
+  nav a{padding:.8rem 0;width:100%}
+  .btn-nav{text-align:center;margin-top:.5rem}
+  .burger[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .burger[aria-expanded=true] i:nth-child(2){opacity:0}
+  .burger[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+}
