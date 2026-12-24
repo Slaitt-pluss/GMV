@@ -191,7 +191,7 @@ section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
 .wa-float:hover{transform:translateY(-2px);filter:brightness(1.07)}
 .wa-float svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 /* El menú de tres líneas aparece antes, para que el botón largo del menú no se desborde */
-@media(max-width:1200px){
+@media(max-width:1340px){
   .burger{display:block}
   nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--g1);padding:0 1.5rem;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s,padding .35s,visibility .35s}
   nav.open{max-height:85vh;padding:1rem 1.5rem 1.5rem;visibility:visible;border-bottom:1px solid rgba(201,162,74,.35)}
@@ -201,3 +201,25 @@ section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
   .burger[aria-expanded=true] i:nth-child(2){opacity:0}
   .burger[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 }
+
+/* Cursos */
+#cursos{background:#fbfbf6}
+.cursos-intro{max-width:44rem;margin-bottom:2rem}
+.cursos-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;align-items:start}
+.curso{background:#fff;border:1px solid rgba(44,58,35,.14);border-top:3px solid var(--gold);border-radius:var(--r);padding:1.8rem;box-shadow:0 8px 22px rgba(28,37,23,.07)}
+.curso h3{font-size:1.4rem;color:var(--g2);margin-bottom:.8rem}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tags li{padding:.3rem .8rem;border:1px solid rgba(201,162,74,.7);border-radius:999px;font-size:.85rem;font-weight:600;color:var(--g2);background:#fbf6e6}
+.curso details{margin-top:1rem;border-top:1px solid rgba(44,58,35,.14);padding-top:.9rem}
+.curso summary{cursor:pointer;font-weight:600;color:var(--g2);list-style:none;display:flex;justify-content:space-between;align-items:center}
+.curso summary::-webkit-details-marker{display:none}
+.curso summary::after{content:"+";color:var(--gold);font-size:1.4rem;line-height:1}
+.curso details[open] summary::after{content:"\2013"}
+.curso details p{margin:.8rem 0 .6rem;font-size:.95rem}
+.check{list-style:none;padding:0;display:grid;gap:.35rem}
+.check li{position:relative;padding-left:1.2rem;font-size:.95rem}
+.check li::before{content:"";position:absolute;left:0;top:.6em;width:.45rem;height:.45rem;background:var(--gold);transform:rotate(45deg)}
+.curso .btn{margin-top:1.3rem}
+.curso-cierre{margin-top:1.2rem;font-family:Fraunces,serif;font-weight:700;font-size:1.1rem;color:var(--g2)}
+@media(max-width:860px){.cursos-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.curso{padding:1.3rem}}

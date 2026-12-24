@@ -19,7 +19,7 @@
   document.querySelectorAll('.wa-direct').forEach((a) => {
     a.addEventListener('click', (e) => {
       e.preventDefault();
-      abrir('Hola, quiero cotizar un servicio de Grupo Médico Vital.');
+      abrir(a.dataset.msg || 'Hola, quiero cotizar un servicio de Grupo Médico Vital.');
     });
   });
 

@@ -27,7 +27,7 @@
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('click', (e) => { if (!header.contains(e.target)) setMenu(false); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
-  addEventListener('resize', () => { if (innerWidth > 1200) setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth > 1340) setMenu(false); });
 
   // Aparición al hacer scroll
   const reveals = document.querySelectorAll('.reveal');
