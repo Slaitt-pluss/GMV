@@ -223,3 +223,9 @@ section#contacto button[type="submit"]{width:100%;margin-top:.2rem}
 .curso-cierre{margin-top:1.2rem;font-family:Fraunces,serif;font-weight:700;font-size:1.1rem;color:var(--g2)}
 @media(max-width:860px){.cursos-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.curso{padding:1.3rem}}
+
+/* Logo circular (inicio y pantalla de carga) */
+.hero-logo{display:grid;place-items:center;aspect-ratio:1;padding:0;border-radius:50%}
+.hero-logo img{width:86%;height:auto}
+.gmv-logo-wrap{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.gmv-logo{width:86%;height:auto}
